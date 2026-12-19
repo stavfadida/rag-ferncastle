@@ -16,11 +16,20 @@ Status: **done**, loaded manually in the Supabase SQL Editor, following Section 
 | `orders`      | 42 | 42 |
 | `order_items` | 64 | 64 |
 
+4. Checked row level security by hand in Supabase. All four tables returned `rowsecurity = true`:
+
+| Table (schema `ferncastle`) | `rowsecurity` |
+|---|---|
+| `customers`   | true |
+| `products`    | true |
+| `orders`      | true |
+| `order_items` | true |
+
 The seed file in this repository is the original one, unchanged since the initial commit.
 
 ## Access notes
 
-- The seed turns on row level security on the four tables and adds no policies, so the public
+- Row level security is on for all four tables (checked above), and the seed adds no policies, so the public
   (anon or publishable) key can read nothing. The bot will read the tables with the secret key or
   the database connection string, which will be kept only in Colab Secrets, never in this repository.
 - The tables are in their own schema, `ferncastle`. A direct Postgres connection reaches it as is;
@@ -41,3 +50,4 @@ seed myself in the SQL Editor of my own project.
 - [`prompts/02-load-database.txt`](../prompts/02-load-database.txt): the original Stage 2 request
 - [`prompts/02b-supabase-access.txt`](../prompts/02b-supabase-access.txt): how to connect my own Supabase account
 - [`prompts/02c-document-manual-load.txt`](../prompts/02c-document-manual-load.txt): documenting the manual load
+- [`prompts/02d-document-rls-check.txt`](../prompts/02d-document-rls-check.txt): documenting the row level security check

@@ -1,0 +1,5 @@
+I manually verified Row Level Security in Supabase. All four ferncastle tables returned rowsecurity = true.
+
+Update the Stage 2 documentation accordingly, save this prompt, commit and push the changes.
+
+Wait for my approval before starting Stage 3.
