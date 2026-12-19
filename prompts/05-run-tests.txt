@@ -1,0 +1,18 @@
+Proceed with the official homework testing stage.
+Read Section 4 of AI_Agents_Homework_RAG_Ferncastle.pdf carefully.
+The chatbot notebook ran successfully in Colab. The initial T12 smoke test calculated the correct refund of $480.65, but the answer did not explicitly state the 15% restocking fee rate or that the lamps have no restocking fee. It also said "before March 7" rather than an inclusive deadline. Treat these as issues to verify during official testing.
+Add one batch-testing cell to the existing 2-ferncastle-chatbot.ipynb notebook that:
+
+* Runs all 15 official tests, T1 through T15.
+* Uses the exact customer IDs and exact messages from the homework PDF.
+* Starts a fresh conversation for every test.
+* Uses the existing chatbot and its tools without changing their implementation.
+* Displays the test number, customer ID, full answer and actual retrieval logs.
+* Displays the full retrieved chunks and database rows for T12, suitable for the required submission screenshots.
+
+Do not hardcode expected answers into the chatbot or automatically mark tests as passed.
+Save this exact prompt in prompts/05-run-tests.txt.
+Do not execute the tests from Claude Code or connect to Supabase. I will run them in Colab.
+Commit and push the updated notebook and prompt only. Do not create additional documentation files yet.
+Also provide the exact new batch-testing cell in your response, so I can paste it into my currently running Colab session without rerunning the setup cells.
+Stop and wait for my approval.
