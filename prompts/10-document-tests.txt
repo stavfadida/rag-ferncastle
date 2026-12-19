@@ -1,0 +1,22 @@
+Create tests.md in the rag-ferncastle repository according to Sections 4 and 7 of the homework instructions.
+Read the executed notebook 2_ferncastle_chatbot (6).ipynb from the parent homework 8 folder.
+For each of the 15 official tests, include:
+
+* Test ID and customer ID.
+* Exact test question.
+* Full actual chatbot answer extracted verbatim from the final batch-test output.
+* Pass or Fail, verified against the homework requirements.
+
+All 15 tests passed the required-answer criteria in the final run. Review them independently and report any limitations honestly, including the unnecessary dispatch-status caveat in T9.
+Document the previous failures and fixes using the saved prompts and the following observed results:
+
+* First batch: 7/15 passed. Failures in T1, T2, T6, T7, T9, T11, T12 and T15.
+* Second batch: 13/15 passed. Remaining failures in T12 and T14.
+* Third batch: 14/15 passed. T6 omitted warranty durations. T7 also contained an incorrect weekday in an unnecessary warranty expiration date.
+* Next batch: 14/15 passed. T6 was fixed, but T7 omitted ordinary return eligibility, the return deadline and refund amount.
+* Final batch: 15/15 passed the required-answer criteria after improving independent retrieval for alternative remedies.
+
+Do not invent previous answers or results. Do not rerun the tests or modify the notebooks. Do not include secrets or connection strings.
+Save this prompt verbatim in prompts/10-document-tests.txt.
+Commit and push only tests.md and the saved prompt to GitHub.
+Do not create README.md or additional documentation yet. Stop after completing this stage.
