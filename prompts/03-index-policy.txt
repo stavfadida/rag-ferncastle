@@ -1,0 +1,19 @@
+Proceed with Stage 3 only: indexing the Ferncastle policy document for RAG.
+Read the homework instructions carefully, especially Sections 3 and 5, and use rag-example/1-index-store-policy.ipynb as a reference. Do not modify rag-example.
+Inside rag-ferncastle:
+
+1. Create a Colab-ready notebook named 1-index-ferncastle-policy.ipynb.
+2. Load the provided Ferncastle_Home_Policy.pdf from our GitHub repository so the notebook works in a fresh Colab session.
+3. Inspect and clean the extracted text. Split the policy into meaningful chunks, preserving section numbers and page numbers in the metadata so the chatbot can cite the policy accurately.
+4. Use OpenAI text-embedding-3-small to generate embeddings.
+5. Store the chunks, metadata and embeddings in a Supabase pgvector table within a separate schema named ferncastle_rag. Use the existing Supabase project. Make repeated indexing safe without duplicating chunks or modifying the existing ferncastle orders schema or any other schema.
+6. Load OPENAI_API_KEY and SUPABASE_DB_URI from Colab Secrets only. Use a direct PostgreSQL connection so no additional Supabase connector or exposed schema configuration is required.
+7. Include a simple retrieval test that displays relevant retrieved chunks, their section numbers and similarity scores.
+8. Keep the design as simple as possible. Do not paste the entire policy into a system prompt or hardcode policy rules.
+9. Save this exact prompt in prompts/03-index-policy.txt.
+
+Do not connect to Supabase from Claude Code or execute the notebook. I will run it myself in Colab.
+Do not implement the chatbot yet. Do not create any additional documentation files or unnecessary features.
+Check the notebook for errors and exposed secrets, then commit and push the notebook and prompt to GitHub.
+Provide the Google Colab link to the new notebook and briefly explain its cells and the chosen chunking settings.
+Stop and wait for my approval.
