@@ -1,0 +1,5 @@
+The currently connected Supabase account is not mine. I share this Claude account with another person.
+
+My Supabase project ID is tumiezjcwnhimwzrpvbu.
+
+Explain how I can securely connect my own Supabase account to this Claude Code session without modifying or disconnecting the other person's existing connection, if possible. Do not make any changes yet.

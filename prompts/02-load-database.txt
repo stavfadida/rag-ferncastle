@@ -1,0 +1,15 @@
+Proceed with Stage 2 only: loading the Ferncastle orders database into Supabase, according to Section 5 of the homework instructions.
+Use my existing Supabase project named club-chatbot. Do not create a new project.
+First, check whether you have authorized access to this project. If not, stop and explain how I can provide access securely. Never ask me to paste credentials into the chat or save them in the repository.
+Before executing the seed file, verify that the ferncastle schema does not already exist. If it exists, stop and notify me, because the seed script drops and recreates that schema.
+Run the provided rag-ferncastle/data/ferncastle_seed.sql file without modifying it.
+Verify that the ferncastle schema contains the four required tables and the expected row counts:
+
+* customers: 15
+* products: 30
+* orders: 42
+* order_items: 64
+
+Verify that row-level security is enabled on all four tables. Do not modify any existing schemas or tables outside ferncastle.
+Save this exact prompt in prompts/02-load-database.txt.
+Report the results. Do not implement RAG, write chatbot code or proceed to the next stage. Wait for my approval.

@@ -1,0 +1,12 @@
+Stage 2 was completed manually through the Supabase SQL Editor, following the homework instructions.
+The original ferncastle_seed.sql file was executed successfully in my correct existing Supabase project, tumiezjcwnhimwzrpvbu.
+Verified row counts:
+
+* customers: 15
+* products: 30
+* orders: 42
+* order_items: 64
+
+Do not connect to Supabase or run the seed file again.
+Document the Stage 2 prompts and the successful manual execution. Commit and push the documentation changes only.
+Do not proceed to Stage 3 until I explicitly approve.
