@@ -1,0 +1,17 @@
+Review the second official Colab test run. The previous refinements improved the results from 7/15 to 13/15 passed.
+Only T12 and T14 remain incomplete under a strict evaluation.
+T12: The refund, restocking fee percentage, pickup fee, non-refundable delivery fee and deadline were all correct. However, the official test answer omitted an explicit statement that the lamps have no restocking fee. Interestingly, the separate T12 smoke test in the same notebook run included this fact correctly. This is an answer-completeness and consistency issue, not a calculation or retrieval failure.
+T14: The chatbot correctly handled the student discount question, but incorrectly stated that delivery to Toronto could not be determined. The retrieval logs show that Section 3.1 was not retrieved in any of its searches. This is a retrieval failure.
+Make only the following general improvements:
+
+1. For calculations involving multiple products, require an explicit item-by-item breakdown of applicable fees, including items with zero fees, exemptions and their reasons.
+2. Improve retrieval for multi-topic questions by searching separately for each topic, using concise policy-oriented search terms. If a search does not retrieve a clear answer, retry with a differently worded, broader topic-focused query and allow a larger retrieval limit when necessary.
+3. Before concluding that the policy has no answer, require a reasonable follow-up search for the relevant rule.
+4. Keep answers focused and complete, avoiding unnecessary explanations or unrelated alternatives.
+
+Do not hardcode Toronto, specific policy sections, test answers, customer-specific behavior or policy values into the runtime logic.
+Preserve the existing architecture, database access restrictions, customer isolation, calculation tools, fixed date, retrieval logs and all 15 official test messages.
+Do not modify the indexing notebook, database, policy document or supplied data.
+Save this exact prompt in prompts/07-refine-remaining-failures.txt.
+Commit and push the updated 2-ferncastle-chatbot.ipynb and prompt only. Do not create additional files or run the official tests yourself.
+Briefly explain the changes and wait for my approval.
