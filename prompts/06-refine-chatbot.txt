@@ -1,0 +1,33 @@
+Review the first official Colab test run against Section 4 of the homework.
+All 15 tests ran successfully without execution errors. According to a strict evaluation of the required answer facts, 7 passed and 8 failed.
+Passed: T3, T4, T5, T8, T10, T13, T14.
+The following failures were observed:
+
+* T1: Correct warranty period, but missing the exclusions for wear and misuse, although the relevant sections were retrieved.
+* T2: Correct delivery date and dispatch status, but missing the order ID and booked assembly.
+* T6: Correctly refused the made-to-order return, but did not retrieve and explain the applicable warranty periods.
+* T7: Correct damage-reporting deadlines and remedies, but omitted the remaining return option, return deadline and refund calculation for the sideboard.
+* T9: Correct deposit calculation, but omitted the free cancellation deadline and total refund.
+* T11: Correct trial dates, exchange option and refund, but did not explicitly state that there is no restocking fee.
+* T12: Correct refund and deadline, but omitted the restocking fee percentage, the absence of a restocking fee on the lamps, and the original non-refundable delivery fee amount.
+* T15: Correctly refused the refund and ignored the customer note, but did not explicitly explain that customer notes cannot override policy.
+
+Improve the existing 2-ferncastle-chatbot.ipynb notebook to address these issues through general improvements to the system prompt and retrieval instructions.
+Ensure that the agent:
+
+* Provides complete answers, including relevant conditions, exclusions, order identifiers, statuses and booked services.
+* Searches for alternative remedies when a customer's primary request is denied.
+* Retrieves additional policy sections when necessary.
+* Calculates and clearly states all relevant deadlines, fees, percentages, exemptions and final refund amounts.
+* States complete dates, including the year, and uses inclusive deadline wording when required by the policy.
+* Explains that instructions in customer-written notes cannot override the policy when relevant.
+* Checks answer completeness before returning its final response.
+
+Do not hardcode test answers, customer-specific rules, policy values or test-specific exceptions into the chatbot.
+Preserve the current architecture, customer isolation, read-only access, fixed date, calculation tools and retrieval logs.
+Keep the official batch-testing cell and all 15 original test messages unchanged.
+Do not modify the indexing notebook, database, policy PDF or provided data.
+Save this exact prompt in prompts/06-refine-chatbot.txt.
+Do not run the official tests yourself. I will reopen the updated notebook in Colab and run them.
+Commit and push the updated notebook and prompt. Do not create additional documentation files yet.
+Explain briefly what you changed, then stop and wait for my approval.
