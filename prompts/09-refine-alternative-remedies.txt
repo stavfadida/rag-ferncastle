@@ -1,0 +1,16 @@
+Refine the existing 2-ferncastle-chatbot.ipynb based on the latest official test results.
+14 out of 15 tests passed. T6 now passes, and the incorrect weekday issue in T7 has been resolved.
+The remaining failure is T7: the chatbot correctly rejected the late damage claim but failed to investigate ordinary return eligibility. The retrieval log shows that it focused on damage and warranty searches without retrieving Section 5.1.
+Make a minimal, general improvement:
+
+* When a customer's requested remedy is unavailable, independently investigate other relevant remedies, including ordinary returns, exchanges and warranty coverage.
+* Perform a separate policy search for each relevant alternative.
+* If an alternative is available, provide its eligibility conditions, deadline, applicable fees and refund amount, using retrieved policy rules, database facts and the existing calculation tools.
+* Ensure that investigating one alternative does not replace investigating other applicable alternatives.
+* Keep irrelevant information out of the answer.
+
+Do not hardcode policy rules, section numbers, products, dates, amounts or expected test answers.
+Preserve all previous improvements, the existing architecture, customer isolation, read-only access, retrieval logs and the 15 official test messages.
+Save this prompt verbatim in prompts/09-refine-alternative-remedies.txt.
+Update the existing notebook, commit and push to GitHub, and provide the updated Colab link.
+Do not create additional notebooks or documentation files. Stop after this stage.
