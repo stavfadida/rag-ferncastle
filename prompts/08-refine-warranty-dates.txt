@@ -1,0 +1,17 @@
+Refine the existing 2-ferncastle-chatbot.ipynb based on the latest test results.
+The remaining issues are:
+
+* T6: The relevant warranty policy was successfully retrieved, but the chatbot omitted the specific warranty durations on two separate runs.
+* T7: The chatbot included an unnecessary warranty expiration date with an incorrect weekday.
+
+Make the following general improvements:
+
+1. Whenever warranty coverage is discussed, including as an alternative to a refused return, explicitly state all applicable warranty periods, covered components, conditions and exclusions from the retrieved policy.
+2. When stating calendar dates and weekdays, use deterministic date calculations rather than guessing. Avoid unnecessary expiration dates when stating the warranty duration is sufficient.
+3. Update the final completeness check to ensure that applicable warranty details are not omitted.
+
+Do not hardcode policy rules, warranty periods, specific products or expected test answers.
+Keep the existing architecture, customer isolation, read-only database access, retrieval logs and all 15 official test messages unchanged.
+Save this prompt verbatim in prompts/08-refine-warranty-dates.txt.
+Update the existing notebook, commit and push the changes to my GitHub repository, and provide the updated Colab link.
+Do not create additional notebooks or documentation files, and do not proceed to the next stage.
