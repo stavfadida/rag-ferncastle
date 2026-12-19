@@ -1,0 +1,15 @@
+We are starting Homework 8 of my AI Agents course.
+Read AI_Agents_Homework_RAG_Ferncastle.pdf carefully and follow its requirements throughout the assignment. Do not implement anything beyond the homework requirements unless necessary.
+The rag-example folder contains the instructor's reference example. Do not modify it.
+For now, perform only the following setup tasks:
+
+1. Verify that the authenticated GitHub CLI account is stavfadida. If not, stop.
+2. Verify that rag-ferncastle contains the policy PDF and all the data files specified in the homework.
+3. Initialize a Git repository inside rag-ferncastle only.
+4. Create a public GitHub repository named rag-ferncastle under my account and connect it as origin. If it already exists, stop and inform me.
+5. Create an appropriate .gitignore to exclude secrets, credentials and environment files.
+6. Save this exact prompt in prompts/01-setup.txt.
+7. Check that no secrets or credentials are included, then commit the initial files and push to GitHub.
+
+Show me the repository URL, the project file structure and the Git status.
+Do not write the chatbot code, modify the provided data, connect to Supabase or proceed to the next stage. Wait for my approval.
